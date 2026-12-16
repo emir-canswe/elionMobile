@@ -15,3 +15,6 @@
 /web-build
 *.hprof
 *.pyc
+
+# Gradle module build outputs
+**/build/
